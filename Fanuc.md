@@ -1,6 +1,6 @@
 # Övergripande
 ## Generell info
-Om du har svårt att läsa eller se bilder kan du zooma med Ctrl + mushjulet.
+### Om du har svårt att läsa eller se bilder kan du zooma med Ctrl + mushjulet.
 ## Serienummer
 ## Backuphantering
 
