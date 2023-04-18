@@ -12,3 +12,5 @@ Om du har svårt att läsa eller se bilder kan du zooma med Ctrl + mushjulet.
 Om du har svårt att läsa eller se bilder kan du zooma med Ctrl + mushjulet.
 ## Serienummer
 ## Backuphantering
+
+![image](https://user-images.githubusercontent.com/3902220/232775481-2617b994-bd97-40cf-925b-03262ca67c93.png)
